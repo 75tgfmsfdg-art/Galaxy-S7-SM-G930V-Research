@@ -29,3 +29,7 @@ Keep device identifiers, personal reports, credentials, recovery keys, account d
 ## License
 
 Original documentation is MIT licensed. Third-party projects and trademarks retain their own licenses.
+
+## Build-host constraint
+
+Current AOSP guidance calls for a 64-bit x86 Linux host, at least 64 GB RAM, and at least 400 GB free disk for a full checkout and build. Confirm the requirements for the exact Android branch before starting; these figures can change. A lower-resource workstation may still perform read-only inspection or build a small Android app, but should not be presented as a full AOSP host. See [AOSP build requirements](https://source.android.com/docs/setup/start/requirements).
