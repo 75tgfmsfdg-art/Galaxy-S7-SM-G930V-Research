@@ -36,3 +36,6 @@ Current AOSP guidance calls for a 64-bit x86 Linux host, at least 64 GB RAM, and
 
 Current project status and remaining verification gate: [docs/CURRENT-STATUS.md](docs/CURRENT-STATUS.md).
 
+## Project updates
+
+Routine verified updates follow the [shared project publishing and improvement policy](https://github.com/75tgfmsfdg-art/Persona-Independent-AI/blob/main/docs/PROJECT-PUBLISHING-POLICY.md).
